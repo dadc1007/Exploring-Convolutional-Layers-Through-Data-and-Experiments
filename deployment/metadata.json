@@ -1,0 +1,36 @@
+{
+  "input_shape": [
+    28,
+    28,
+    1
+  ],
+  "normalization": "pixels/255.0",
+  "label_remap": "labels > 9 are shifted down by 1",
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ]
+}
